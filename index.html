@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#151821">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon-192.png">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <title>DM App</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: #0d0f15; color: #f1f2f6; }
+    #app { max-width: 480px; margin: 0 auto; height: 100vh; height: 100dvh; background: #151821; display: flex; flex-direction: column; overflow: hidden; }
+    .center { flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 24px; gap: 12px; text-align: center; overflow: auto; }
+    .big { font-size: 56px; }
+    h1 { margin: 0; font-size: 20px; }
+    p { margin: 0; color: #a3a8b8; line-height: 1.5; }
+    button { font: inherit; padding: 13px 16px; border-radius: 12px; border: 0; background: #5865f2; color: #fff; cursor: pointer; }
+    button.alt { background: transparent; color: #aab1ff; border: 1.5px solid #5865f2; }
+    button.ok { background: #2e7d32; padding: 8px 14px; }
+    button.no { background: #c62828; padding: 8px 14px; }
+    button:disabled { opacity: .5; }
+    input { font: inherit; padding: 13px; border: 1.5px solid #343a4a; border-radius: 12px; width: 100%; background: #1e222d; color: #f1f2f6; }
+    input::placeholder { color: #7c8294; }
+    .bar { display: flex; align-items: center; gap: 8px; padding: 14px 16px; background: #1b1f2b; border-bottom: 1px solid #252934; }
+    .bar h1 { flex: 1; font-size: 18px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .bar button { background: rgba(255,255,255,.12); padding: 8px 12px; }
+    .list { flex: 1; overflow: auto; }
+    .row { display: flex; align-items: center; gap: 10px; padding: 14px 16px; border-bottom: 1px solid #252934; text-align: left; }
+    .who { flex: 1; min-width: 0; }
+    .who b, .who span { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .who span { color: #9297a5; font-size: 13px; }
+    .muted { color: #9297a5; padding: 14px 16px; text-align: center; font-size: 14px; }
+    .err { color: #ff6b6b; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <div id="app"><div class="center"><p>Loading...</p></div></div>
+  <div id="recaptcha-container"></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
