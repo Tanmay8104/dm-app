@@ -1,6 +1,6 @@
 {
-  "name": "DM App",
-  "short_name": "DM App",
+  "name": "Dmtify",
+  "short_name": "Dmtify",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
